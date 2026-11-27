@@ -1,0 +1,18 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "learn-mcp-step-02",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-11-26",
+	"observability": {
+		"enabled": true
+	},
+	// Notes live in Workers KV, so every copy of the Worker reads the same data.
+	// Replace the id with the one printed by:
+	//   npx wrangler kv namespace create NOTES
+	"kv_namespaces": [
+		{
+			"binding": "NOTES",
+			"id": "3b9118b1fae24118ac6337a50c37a244"
+		}
+	]
+}
