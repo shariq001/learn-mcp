@@ -1,0 +1,3 @@
+BETTER_AUTH_URL=http://localhost:8787
+BETTER_AUTH_SECRET=replace-me-with-32-char-secret
+DATABASE_URL=postgres://user:password@ep-example.region.aws.neon.tech/neondb?sslmode=require
