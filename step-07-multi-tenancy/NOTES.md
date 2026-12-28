@@ -2,7 +2,7 @@
 
 Live server: https://learn-mcp-step-07.muhammadshariq.workers.dev/mcp
 Route: On my own
-Hours: at home 2 · total 
+Hours: at home 2 · total 2
 
 ## What I built and how to run it
 
