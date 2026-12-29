@@ -1,0 +1,6 @@
+BETTER_AUTH_URL=http://localhost:8787
+BETTER_AUTH_SECRET=replace-me-with-32-char-secret
+DATABASE_URL=postgres://user:password@ep-example.region.aws.neon.tech/neondb?sslmode=require
+CLOUDFLARE_HYPERDRIVE_LOCAL_CONNECTION_STRING_HYPERDRIVE=postgres://user:password@ep-example.region.aws.neon.tech/neondb?sslmode=require
+CLOUDFLARE_ACCOUNT_ID=replace-with-your-cloudflare-account-id
+WORKERS_AI_API_TOKEN=replace-with-workers-ai-token
