@@ -1,0 +1,77 @@
+{
+  "description": "Fixed 12-question retrieval eval set (6 per company: 5 policy answers + 1 abstain).",
+  "questions": [
+    {
+      "id": "a-1",
+      "orgId": "demo-org",
+      "query": "What wholesale discount can a sales rep approve without manager sign-off?",
+      "expected": { "document": "discounts.md", "line": 1 }
+    },
+    {
+      "id": "a-2",
+      "orgId": "demo-org",
+      "query": "Do bulk volume orders over 100 units of a SKU get a discount?",
+      "expected": { "document": "discounts.md", "line": 3 }
+    },
+    {
+      "id": "a-3",
+      "orgId": "demo-org",
+      "query": "What is our return policy for opened food or beverage packages?",
+      "expected": { "document": "returns.md", "line": 2 }
+    },
+    {
+      "id": "a-4",
+      "orgId": "demo-org",
+      "query": "How soon must refrigerated dairy items be reported for a refund?",
+      "expected": { "document": "returns.md", "line": 3 }
+    },
+    {
+      "id": "a-5",
+      "orgId": "demo-org",
+      "query": "What happens when a customer invoice is overdue by more than 15 days?",
+      "expected": { "document": "credit-terms.md", "line": 3 }
+    },
+    {
+      "id": "a-6",
+      "orgId": "demo-org",
+      "query": "What is our parental leave policy for warehouse employees?",
+      "expected": "abstain"
+    },
+    {
+      "id": "b-1",
+      "orgId": "company-b",
+      "query": "What wholesale discount can a sales rep approve without manager sign-off?",
+      "expected": { "document": "discounts.md", "line": 1 }
+    },
+    {
+      "id": "b-2",
+      "orgId": "company-b",
+      "query": "What welcome discount is allowed for new-customer introductory orders?",
+      "expected": { "document": "discounts.md", "line": 3 }
+    },
+    {
+      "id": "b-3",
+      "orgId": "company-b",
+      "query": "Can unopened shelf-stable products be returned and is there a restocking fee?",
+      "expected": { "document": "returns.md", "line": 1 }
+    },
+    {
+      "id": "b-4",
+      "orgId": "company-b",
+      "query": "Are chilled cold-chain items eligible for return after delivery?",
+      "expected": { "document": "returns.md", "line": 3 }
+    },
+    {
+      "id": "b-5",
+      "orgId": "company-b",
+      "query": "When is a customer account with an overdue balance placed on credit hold?",
+      "expected": { "document": "credit-terms.md", "line": 2 }
+    },
+    {
+      "id": "b-6",
+      "orgId": "company-b",
+      "query": "Do we reimburse international flight upgrades for executives?",
+      "expected": "abstain"
+    }
+  ]
+}
